@@ -1,0 +1,13 @@
+{
+  "private": true,
+  "dependencies": {
+    "@tiptap/core": "3.35.3",
+    "@tiptap/extension-image": "3.35.3",
+    "@tiptap/extension-text-align": "3.35.3",
+    "@tiptap/starter-kit": "3.35.3",
+    "esbuild": "0.28.2"
+  },
+  "scripts": {
+    "build": "esbuild visual.js --bundle --minify --outfile=../../public/visual.js"
+  }
+}

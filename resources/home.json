@@ -1,0 +1,203 @@
+{
+  "shelf": {
+    "badge": [
+      "Saat ini",
+      "Currently into"
+    ],
+    "headline": [
+      "Di rak saya",
+      "On my shelf"
+    ],
+    "intro": [
+      "Empat hal yang sedang menemani hari-hari saya di luar kelas.",
+      "Four things keeping me company outside the classroom."
+    ],
+    "label0": [
+      "Dimainkan",
+      "Playing"
+    ],
+    "title0": [
+      "Hollow Knight",
+      "Hollow Knight"
+    ],
+    "text0": [
+      "Cara sebuah peta membuat kita penasaran pada ruang kosong.",
+      "How a map makes us curious about empty spaces."
+    ],
+    "label1": [
+      "Didengar",
+      "Listening"
+    ],
+    "title1": [
+      "City Pop",
+      "City Pop"
+    ],
+    "text1": [
+      "Suara nostalgia untuk kota yang belum pernah saya kunjungi.",
+      "Nostalgia for a city I’ve never visited."
+    ],
+    "label2": [
+      "Dibaca",
+      "Reading"
+    ],
+    "title2": [
+      "The Creative Act",
+      "The Creative Act"
+    ],
+    "text2": [
+      "Mencatat detail kecil sebagai latihan untuk lebih peka.",
+      "Taking notes on small details to train attention."
+    ],
+    "label3": [
+      "Ditonton",
+      "Watching"
+    ],
+    "title3": [
+      "Cinema Paradiso",
+      "Cinema Paradiso"
+    ],
+    "text3": [
+      "Apa yang kita rindukan dari sebuah bioskop ketika gedungnya sudah hilang?",
+      "What do we miss about a cinema when the building is gone?"
+    ]
+  },
+  "desk": {
+    "badge": [
+      "Di balik layar",
+      "Behind the scenes"
+    ],
+    "headline": [
+      "Meja digital saya",
+      "My digital desk"
+    ],
+    "intro": [
+      "Pilih angka di meja untuk membuka cerita di balik setiap benda.",
+      "Pick a number to discover the story behind each object."
+    ],
+    "title0": [
+      "Komputer",
+      "Computer"
+    ],
+    "text0": [
+      "Tempat ide dari kelas bertemu dengan draf esai dan eksperimen digital.",
+      "Where classroom ideas meet essay drafts and digital experiments."
+    ],
+    "x0": 52,
+    "y0": 47,
+    "title1": [
+      "Buku",
+      "Books"
+    ],
+    "text1": [
+      "Satu halaman yang dilipat sering menjadi awal pertanyaan untuk mahasiswa.",
+      "One dog-eared page can inspire a question for my students."
+    ],
+    "x1": 70,
+    "y1": 24,
+    "title2": [
+      "Pemutar musik",
+      "Record player"
+    ],
+    "text2": [
+      "Lagu yang sama bisa terasa berbeda ketika sampul albumnya berganti.",
+      "A new album cover can change how a familiar song feels."
+    ],
+    "x2": 84,
+    "y2": 51,
+    "title3": [
+      "Controller",
+      "Controller"
+    ],
+    "text3": [
+      "Saya suka mengamati bagaimana game mengajarkan aturan tanpa banyak kata.",
+      "I like seeing how games teach rules with very few words."
+    ],
+    "x3": 49,
+    "y3": 65
+  },
+  "focus": {
+    "headline": [
+      "Sorotan riset",
+      "Research spotlight"
+    ],
+    "intro": [
+      "Pertanyaan tentang perilaku konsumen yang menarik untuk diteliti.",
+      "Questions about consumer behavior worth investigating."
+    ],
+    "title0": [
+      "Kapan kita percaya pada rekomendasi AI?",
+      "When do we trust AI recommendations?"
+    ],
+    "text0": [
+      "Bagaimana penjelasan di balik sebuah rekomendasi memengaruhi keputusan kita untuk mencoba merek baru?",
+      "How does explaining a recommendation affect our willingness to try a new brand?"
+    ],
+    "title1": [
+      "Apa yang membuat penggemar bertahan?",
+      "What makes fans stay?"
+    ],
+    "text1": [
+      "Menelusuri peran interaksi antaranggota komunitas dalam membangun kedekatan dengan sebuah game.",
+      "Exploring how community conversations build attachment to a game."
+    ],
+    "title2": [
+      "Apakah label sederhana mengubah pilihan kita?",
+      "Can simple labels change our choices?"
+    ],
+    "text2": [
+      "Membandingkan peran warna dan informasi angka ketika orang memilih minuman dalam waktu singkat.",
+      "Comparing colors and numbers when people choose a drink in a hurry."
+    ]
+  },
+  "words": {
+    "pick": [
+      "Pilihan Ridho",
+      "Editor’s pick"
+    ],
+    "interests": [
+      "Jelajahi minat saya",
+      "Explore my interests"
+    ],
+    "connect": [
+      "Mari terhubung",
+      "Let’s connect"
+    ],
+    "day": [
+      "Siang",
+      "Day"
+    ],
+    "night": [
+      "Malam",
+      "Night"
+    ],
+    "up": [
+      "Ke atas",
+      "Back to top"
+    ],
+    "secret": [
+      "Anda menemukan rahasia!",
+      "Secret unlocked!"
+    ],
+    "surprise": [
+      "Tiket bioskop untuk satu orang. Selamat membaca!",
+      "One cinema ticket. Enjoy the read!"
+    ],
+    "close": [
+      "Tutup",
+      "Close"
+    ],
+    "menuLabel": [
+      "Menu",
+      "Menu"
+    ]
+  },
+  "icons": [
+    "M3 9h5l12-5v16L8 15H3zM6 15l2 6h4l-2-5",
+    "M4 6h16v14H4zM12 6V2M8 11v1m8-1v1m-6 4h4",
+    "M3 4h18v13H3zM8 21h8m-4-4v4",
+    "M4 7Q5 4 9 6h6q4-2 5 1l2 11q-1 4-6-2H8q-5 6-6 2zM6 11h4m-2-2v4m7-2h.5m2-2h.5",
+    "M3 4h18v16H3zM7 4v16M17 4v16M3 9h4m10 0h4M3 15h4m10 0h4",
+    "M9 17V5l11-2v12M9 17a3 3 0 1 1-3-3h3M20 15a3 3 0 1 1-3-3h3",
+    "M3 5q4-2 9 1 5-3 9-1v15q-5-2-9 0-4-2-9 0zM12 6v14"
+  ]
+}

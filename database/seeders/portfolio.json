@@ -1,0 +1,317 @@
+{
+    "entries": [
+        {
+            "slug": "home",
+            "topic": "page",
+            "title_id": "Halo, saya",
+            "title_en": "Hi, I’m",
+            "body_id": "Saya dosen Manajemen di Universitas Negeri Makassar. Saya menulis tentang cara kita memilih, dari barang virtual dalam game hingga produk yang viral di layar ponsel.",
+            "body_en": "I teach management at Universitas Negeri Makassar. I write about how we make choices, from virtual goods in games to products that go viral on our phones.",
+            "journal": null,
+            "link": null,
+            "publication_year": null,
+            "cover": "7"
+        },
+        {
+            "slug": "about",
+            "topic": "page",
+            "title_id": "Tentang saya",
+            "title_en": "About me",
+            "body_id": "Saya Ridho Achmad. Di jurnal akademik, Anda akan menemukan tulisan saya dengan nama Achmad Ridha. Saya mengajar di Program Studi S1 Manajemen, Fakultas Ekonomi dan Bisnis, Universitas Negeri Makassar.\n\nSaya tertarik pada perilaku konsumen dan sistem informasi pemasaran. Ketika seseorang membeli barang di dalam game, misalnya, apa yang sebenarnya ia cari? Pertanyaan seperti ini menghubungkan pekerjaan saya di kampus dengan hal-hal yang saya nikmati sehari-hari, dari film dan musik hingga game, teknologi, dan AI.",
+            "body_en": "I’m Ridho Achmad. My academic work appears under the name Achmad Ridha. I teach in the undergraduate Management program at the Faculty of Economics and Business, Universitas Negeri Makassar.\n\nI study consumer behavior and marketing information systems. When people buy an item in a game, what are they really looking for? Questions like this connect my work on campus with my interests in film, music, games, technology and AI.",
+            "journal": null,
+            "link": null,
+            "publication_year": null,
+            "cover": "7"
+        },
+        {
+            "slug": "now",
+            "topic": "page",
+            "title_id": "Kini",
+            "title_en": "Now",
+            "body_id": "Saya sedang memikirkan bagaimana rekomendasi AI, komunitas penggemar, dan fitur belanja langsung memengaruhi cara kita menemukan suatu produk.",
+            "body_en": "I’m thinking about how AI recommendations, fan communities and live shopping shape the way we discover products.",
+            "journal": null,
+            "link": null,
+            "publication_year": null,
+            "cover": "7"
+        },
+        {
+            "slug": "research",
+            "topic": "page",
+            "title_id": "Riset dan publikasi",
+            "title_en": "Research and publications",
+            "body_id": "Di sini saya mengumpulkan riset tentang perilaku konsumen. Sebagian berangkat dari pengalaman orang-orang di Makassar ketika bermain game, berbelanja, dan mengikuti tren digital.",
+            "body_en": "Here I collect my research on consumer behavior, including studies of how people in Makassar play games, shop and follow digital trends.",
+            "journal": null,
+            "link": null,
+            "publication_year": null,
+            "cover": "7"
+        },
+        {
+            "slug": "produk-virtual-game-makassar",
+            "topic": "research",
+            "title_id": "Analisis Motif Konsumen dalam Membeli Produk Virtual Pada Game Online di Kota Makassar",
+            "title_en": "Why Consumers Buy Virtual Goods in Online Games in Makassar",
+            "body_id": "Mengapa pemain membayar untuk benda yang hanya bisa digunakan di dalam game? Survei terhadap 180 responden di Makassar menempatkan ketertarikan pribadi sebagai motif yang paling menonjol.\n\nAnalisis terhadap 18 variabel juga menemukan empat kelompok motif lain. Pemain mempertimbangkan hubungan dengan pemain lain, nilai barang yang mereka rasakan, pengalaman bermain, dan keinginan mendukung penyedia game.\n\n**Penulis**  \nAchmad Ridha & Rosnaini Daga\n\n**Judul asli**  \nAnalisis Motif Konsumen dalam Membeli Produk Virtual Pada Game Online di Kota Makassar\n\nDOI 10.56858/jmpkn.v3i2.28",
+            "body_en": "Why pay for an item that exists only inside a game? In a survey of 180 respondents in Makassar, personal interest emerged as the most prominent motive.\n\nThe analysis grouped 18 variables into five factors. The other four involved social connections, perceived value, gameplay experience and support for the game provider.\n\n**Authors**  \nAchmad Ridha & Rosnaini Daga\n\n**Original title**  \nAnalisis Motif Konsumen dalam Membeli Produk Virtual Pada Game Online di Kota Makassar\n\nDOI 10.56858/jmpkn.v3i2.28",
+            "journal": "Jurnal Manajemen Perbankan Keuangan Nitro, 3(2), 52–63",
+            "link": "https://doi.org/10.56858/jmpkn.v3i2.28",
+            "publication_year": 2020,
+            "cover": "7"
+        },
+        {
+            "slug": "produk-viral-shopee-makassar",
+            "topic": "research",
+            "title_id": "Analisis Perilaku Konsumen terhadap Minat Beli Produk Viral pada E-Commerce Shopee di Kota Makassar",
+            "title_en": "What Shapes Interest in Viral Products on Shopee in Makassar?",
+            "body_id": "Saat sebuah produk ramai dibicarakan, apa yang membuat orang ingin membelinya? Studi ini mengamati minat beli 100 responden di Makassar terhadap produk viral di Shopee.\n\nFaktor individu dan lingkungan sosial berkaitan positif dan signifikan dengan minat beli. Hubungan dengan faktor psikologis tidak mencapai ambang signifikansi 5%. Studi ini mengukur niat membeli, sehingga hasilnya tidak menunjukkan berapa banyak transaksi yang terjadi.\n\n**Penulis**  \nAchmad Ridha, Sudirman Kati, Handayani Hasan & Lidya Anastasya\n\n**Judul asli**  \nAnalisis Perilaku Konsumen terhadap Minat Beli Produk Viral pada E-Commerce Shopee di Kota Makassar\n\nDOI 10.47134/jebmi.v2i3.394",
+            "body_en": "When a product goes viral, what makes people want to buy it? This study examined purchase intentions among 100 respondents in Makassar who use Shopee.\n\nIndividual and social factors were positively associated with purchase intentions. The association with psychological factors did not reach the 5% significance threshold. The study examined intent, so its results do not tell us how many purchases actually occurred.\n\n**Authors**  \nAchmad Ridha, Sudirman Kati, Handayani Hasan & Lidya Anastasya\n\n**Original title**  \nAnalisis Perilaku Konsumen terhadap Minat Beli Produk Viral pada E-Commerce Shopee di Kota Makassar\n\nDOI 10.47134/jebmi.v2i3.394",
+            "journal": "Journal of Economics, Bussiness and Management Issues, 1(4), 245–256",
+            "link": "https://doi.org/10.47134/jebmi.v2i3.394",
+            "publication_year": 2024,
+            "cover": "12"
+        },
+        {
+            "slug": "live-shopping-tiktok-shop",
+            "topic": "research",
+            "title_id": "Kualitas Produk, Live Shopping, dan Informasi Produk dalam Keputusan Pembelian",
+            "title_en": "An Analysis of Consumer Purchase Decisions Influenced by Product Quality, Live Shopping, and Product Information",
+            "body_id": "Ketika produk dijual melalui siaran langsung, bagaimana pembeli menilai barangnya? Sebanyak 85 konsumen di Makassar yang pernah membeli produk perawatan kendaraan Nanotech Protection di TikTok Shop berpartisipasi dalam studi ini.\n\nKualitas barang, pengalaman mengikuti live shopping, dan informasi produk masing-masing berkaitan positif dengan keputusan pembelian. Hasilnya memberikan gambaran tentang pembeli produk perawatan kendaraan di platform tersebut.\n\n**Penulis**  \nAzlan Azhari, Achmad Ridha & Hasnidar Hasnidar\n\n**Judul asli**  \nAn Analysis of Consumer Purchase Decisions Influenced by Product Quality, Live Shopping, and Product Information\n\nDOI 10.60079/amfr.v3i2.511",
+            "body_en": "How do shoppers evaluate products sold through livestreams? This study surveyed 85 buyers in Makassar who had purchased Nanotech Protection vehicle care products on TikTok Shop.\n\nProduct quality, the live shopping experience and product information each had a positive association with purchase decisions in this sample. The findings relate specifically to vehicle care shoppers on this platform.\n\n**Authors**  \nAzlan Azhari, Achmad Ridha & Hasnidar Hasnidar\n\n**Original title**  \nAn Analysis of Consumer Purchase Decisions Influenced by Product Quality, Live Shopping, and Product Information\n\nDOI 10.60079/amfr.v3i2.511",
+            "journal": "Advances in Management & Financial Reporting, 3(2), 119–131",
+            "link": "https://doi.org/10.60079/amfr.v3i2.511",
+            "publication_year": 2025,
+            "cover": "14"
+        }
+    ],
+    "settings": {
+        "portfolio": {
+            "name": "Achmad Ridha",
+            "title": [
+                "Profil akademik",
+                "Academic profiles"
+            ],
+            "affiliation": [
+                "S1 Manajemen · Universitas Negeri Makassar",
+                "Management · Universitas Negeri Makassar"
+            ],
+            "places": [
+                "home",
+                "about",
+                "research"
+            ],
+            "profiles": {
+                "scholar": "https://scholar.google.com/citations?user=mfYcnWwAAAAJ",
+                "sinta": "https://sinta.kemdiktisaintek.go.id/authors/profile/6736198",
+                "garuda": "https://garuda.kemdiktisaintek.go.id/author/view/8078202",
+                "orcid": "https://orcid.org/0009-0007-2745-7149",
+                "scopus": null
+            },
+            "mode": "picked",
+            "selected": [
+                "produk-virtual-game-makassar",
+                "produk-viral-shopee-makassar",
+                "live-shopping-tiktok-shop"
+            ]
+        },
+        "sections": {
+            "line12": [
+                "Jelajahi riset",
+                "Explore research"
+            ],
+            "line13": [
+                "Tentang saya",
+                "About me"
+            ],
+            "line16": [
+                "Tulisan terbaru",
+                "Latest writing"
+            ],
+            "line17": [
+                "Lihat semua",
+                "View all"
+            ],
+            "line31": [
+                "Catatan singkat",
+                "Short notes"
+            ],
+            "line32": [
+                "Lihat riset",
+                "Explore research"
+            ],
+            "transition": "rush",
+            "limit": "3",
+            "notes": "3",
+            "primary": "research",
+            "secondary": "about",
+            "featured": null,
+            "positions": {
+                "hero": 1,
+                "feature": 2,
+                "research": 3,
+                "latest": 4,
+                "interests": 5,
+                "shelf": 6,
+                "notes": 7,
+                "desk": 8
+            },
+            "animation": 1,
+            "hidden": [],
+            "omit": []
+        },
+        "shelf": {
+            "badge": [
+                "Saat ini",
+                "Currently into"
+            ],
+            "headline": [
+                "Di radar saya",
+                "On my radar"
+            ],
+            "intro": [
+                "Empat topik yang mempertemukan minat saya pada budaya populer dan pemasaran.",
+                "Four topics that bring together my interests in popular culture and marketing."
+            ],
+            "label0": [
+                "Game",
+                "Games"
+            ],
+            "title0": [
+                "Barang virtual",
+                "Virtual goods"
+            ],
+            "text0": [
+                "Apa yang membuat pemain rela membayar untuk tampilan karakter yang tidak menambah kemampuan bermain?",
+                "Why pay for a cosmetic item that gives a character no advantage in a game?"
+            ],
+            "label1": [
+                "Musik",
+                "Music"
+            ],
+            "title1": [
+                "Penemuan lagu",
+                "Music discovery"
+            ],
+            "text1": [
+                "Kapan potongan lagu di media sosial membuat kita mencari album lengkapnya?",
+                "When does a clip on social media send us looking for the full album?"
+            ],
+            "label2": [
+                "Teknologi",
+                "Technology"
+            ],
+            "title2": [
+                "Rekomendasi AI",
+                "AI recommendations"
+            ],
+            "text2": [
+                "Bagaimana merek bisa masuk dalam daftar pilihan ketika konsumen meminta saran dari AI?",
+                "How does a brand make the shortlist when a shopper asks AI for advice?"
+            ],
+            "label3": [
+                "Film",
+                "Film"
+            ],
+            "title3": [
+                "Penonton dan fandom",
+                "Film fandom"
+            ],
+            "text3": [
+                "Bagaimana obrolan penggemar setelah menonton ikut menentukan siapa yang membeli tiket berikutnya?",
+                "How do conversations among fans influence who buys the next ticket?"
+            ],
+            "omit": []
+        },
+        "focus": {
+            "headline": [
+                "Riset pilihan",
+                "Selected research"
+            ],
+            "intro": [
+                "Bagaimana orang memutuskan untuk membeli sesuatu di ruang digital? Tiga studi di Makassar menelaah pertanyaan ini dari sudut yang berbeda.",
+                "How do people decide what to buy online? These studies in Makassar explore that question from different perspectives."
+            ],
+            "title0": [
+                "Kapan kita percaya pada rekomendasi AI?",
+                "When do we trust AI recommendations?"
+            ],
+            "text0": [
+                "Bagaimana penjelasan di balik sebuah rekomendasi memengaruhi keputusan kita untuk mencoba merek baru?",
+                "How does explaining a recommendation affect our willingness to try a new brand?"
+            ],
+            "title1": [
+                "Apa yang membuat penggemar bertahan?",
+                "What makes fans stay?"
+            ],
+            "text1": [
+                "Menelusuri peran interaksi antaranggota komunitas dalam membangun kedekatan dengan sebuah game.",
+                "Exploring how community conversations build attachment to a game."
+            ],
+            "title2": [
+                "Apakah label sederhana mengubah pilihan kita?",
+                "Can simple labels change our choices?"
+            ],
+            "text2": [
+                "Membandingkan peran warna dan informasi angka ketika orang memilih minuman dalam waktu singkat.",
+                "Comparing colors and numbers when people choose a drink in a hurry."
+            ],
+            "omit": []
+        },
+        "desk": {
+            "badge": [
+                "Di balik layar",
+                "Behind the scenes"
+            ],
+            "headline": [
+                "Meja digital saya",
+                "My digital desk"
+            ],
+            "intro": [
+                "Pilih angka di meja untuk membuka cerita di balik setiap benda.",
+                "Pick a number to discover the story behind each object."
+            ],
+            "title0": [
+                "Komputer",
+                "Computer"
+            ],
+            "text0": [
+                "Di sini saya menghubungkan sistem informasi pemasaran dengan cara konsumen menemukan produk.",
+                "I explore the link between marketing information systems and product discovery."
+            ],
+            "x0": 52,
+            "y0": 47,
+            "title1": [
+                "Buku",
+                "Books"
+            ],
+            "text1": [
+                "Buku dan artikel jurnal menjadi bahan untuk membahas perilaku konsumen di kelas.",
+                "Books and journal articles inform my classroom discussions on consumer behavior."
+            ],
+            "x1": 70,
+            "y1": 24,
+            "title2": [
+                "Pemutar musik",
+                "Record player"
+            ],
+            "text2": [
+                "Musik membuat saya penasaran tentang cara platform mempertemukan artis dengan pendengar baru.",
+                "Music makes me curious about how platforms connect artists with new listeners."
+            ],
+            "x2": 84,
+            "y2": 51,
+            "title3": [
+                "Controller",
+                "Controller"
+            ],
+            "text3": [
+                "Game membawa saya pada penelitian tentang motif pembelian barang virtual di Makassar.",
+                "Games led me to study why players in Makassar buy virtual goods."
+            ],
+            "x3": 49,
+            "y3": 65,
+            "omit": []
+        }
+    }
+}

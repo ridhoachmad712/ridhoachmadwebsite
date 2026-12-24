@@ -1,0 +1,33 @@
+.prose figure,.ProseMirror figure{margin:1.7em auto;max-width:100%;display:block}
+figure[data-size=medium]{width:75%}figure[data-size=small]{width:50%}
+figure[data-kind] img,figure[data-kind] video,figure[data-kind] iframe{width:100%;display:block;border:0;border-radius:10px;height:auto}
+figure[data-kind] iframe{aspect-ratio:16/9}
+figure[data-kind] figcaption{text-align:center;margin-top:10px;line-height:1.5;font-size:14px;color:#53627a}
+.prose hr,.ProseMirror hr{border:0;border-top:1px solid #d5deec;margin:26px 0}
+.prose code,.ProseMirror code{background:#eef3fb;padding:2px 5px;border-radius:4px}
+.prose pre,.ProseMirror pre{padding:14px;background:#eef3fb;border-radius:8px;white-space:pre-wrap}
+.writer{border-radius:12px;border:1px solid #dce2ec;background:white;margin-top:16px}
+.writer:focus-within{border-color:#98ade9}
+.formatbar,.writerfoot,.insert-buttons{display:flex;align-items:center;gap:4px;flex-wrap:wrap}
+.formatbar{padding:9px;background:#f7f9fd;border-radius:12px 12px 0 0;border-bottom:1px solid #e4e8f1;position:sticky;top:0;z-index:2}
+.studio .formatbar select{width:auto;margin:0;padding:7px;font-size:13px;max-width:120px}
+.formatbar button{border-radius:6px;padding:7px;min-width:32px;min-height:32px;display:inline-flex;gap:5px;align-items:center;justify-content:center;font-size:13px;color:#364566}
+.formatbar svg{width:17px;height:17px}
+.formatbar button:hover,.formatbar button[aria-pressed=true]{background:#e0e9ff;color:#133fcb}
+.formatbar .insert-action{color:#1843c5;background:white;border:1px solid #dae2f6}
+.ProseMirror{outline:none;min-height:360px;padding:18px 21px;line-height:1.7;font-size:17px;overflow-wrap:anywhere;scroll-margin:130px 0}
+.ProseMirror p{margin:0 0 14px}
+.ProseMirror h2,.ProseMirror h3{margin:22px 0 12px;font-size:1.55em}
+.ProseMirror h3{font-size:1.24em}
+.ProseMirror blockquote{margin:20px 0;padding-left:18px;border-left:4px solid var(--b)}
+.ProseMirror img{max-width:100%}
+.ProseMirror a{color:var(--b);text-decoration:underline}
+.ProseMirror figure{cursor:pointer;border-radius:10px;outline:1px solid #e4e8f1;position:relative}
+.ProseMirror figure:hover,.ProseMirror .ProseMirror-selectednode{outline:2px solid var(--b)}
+.ProseMirror figure video{pointer-events:none}
+.ProseMirror .embed{background:#ecf2ff;aspect-ratio:16/9;display:grid;place-items:center;color:#1941b7;border-radius:10px;font-size:16px}
+.ProseMirror figure:after{content:'Sunting';position:absolute;top:8px;right:8px;background:white;color:var(--b);border-radius:6px;padding:3px 9px;font-size:12px;font-weight:600}
+.writerfoot{justify-content:space-between;padding:12px 16px;border-top:1px solid #e4e8f1;font-size:14px;color:var(--b)}
+#insert{max-width:480px}#insert h2{font-size:23px}#problem{color:#aa2517}
+.insert-buttons{justify-content:flex-end;gap:10px;margin-top:22px}#remove{margin-right:auto;color:#9c2025}
+@media(max-width:700px){.studio .editor:has(.writer){display:block}.studio .editor:has(.writer) section.panel{padding:12px}.studio .editor aside{margin-top:16px}.formatbar{gap:2px;padding:6px}.formatbar button{padding:6px;min-width:30px}.ProseMirror{padding:14px;min-height:280px}.studio dialog{padding:18px}.writerfoot{padding:9px}.studio .formatbar select{max-width:98px}}

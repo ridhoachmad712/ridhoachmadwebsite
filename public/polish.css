@@ -1,0 +1,61 @@
+body{--b:#123fec}
+.site header{padding-block:24px}
+.site nav a{position:relative}
+.site nav .on:after{content:'';position:absolute;bottom:-7px;height:3px;background:currentColor;left:0;right:0}
+.hero{isolation:isolate}
+.hero h1{letter-spacing:-.055em}
+.hero p{color:#303549}
+.hero .actions{margin-bottom:15px}
+#motion{font-size:13px;color:#566078;font-weight:550;padding:7px 15px}
+#motion:hover{color:var(--b)}
+.object{animation-duration:3s;isolation:isolate}
+.object:after{content:attr(aria-label);visibility:hidden;position:absolute;top:96%;left:50%;transform:translateX(-50%);color:white;background:#171d32;padding:4px 12px;font:600 13px/1.5 'Segoe UI',sans-serif;border-radius:8px;white-space:nowrap}
+.object:is(:hover,:focus-visible){z-index:3;animation-play-state:paused}
+.object:is(:hover,:focus-visible):after{visibility:visible}
+.object i{position:absolute;pointer-events:none;display:block}
+.pixel-1 .art{clip-path:polygon(0 0,100% 0,100% 17%,78% 17%,78% 27%,88% 31%,100% 31%,100% 78%,84% 78%,84% 100%,0 100%)!important}
+.pixel-1 i{inset:0;background:url(/pixel.png) 2.80857% 18.16794% /839.344% 277.507% no-repeat;clip-path:polygon(78% 17%,100% 17%,100% 31%,88% 31%,78% 27%);transform-origin:84% 29%;animation:greet 5s steps(5) infinite}
+.pixel-1:is(:hover,:focus) .art{transform:none}
+.still .pixel-1 i{display:block}
+@media(prefers-reduced-motion:reduce){.pixel-1 i{display:block}}
+@media(max-width:760px){.studio nav{gap:18px}.studio textarea{scroll-margin-bottom:140px}}
+.pixel-2 .art{animation:book 4s ease-in-out infinite}
+.pixel-3 i{width:6%;aspect-ratio:1;top:47%;left:77%;background:#ffdc75;box-shadow:0 0 8px orange;animation:pulse 2.6s steps(2) infinite}
+.pixel-4 i{left:27%;top:28%;width:32%;height:10%;background:#1945bf;transform:rotate(9deg);animation:blink 4.6s steps(1) infinite}
+.pixel-5 .art{animation:tilt 4.7s ease-in-out infinite}
+.pixel-6 i{width:4%;height:10%;left:44%;top:21%;background:#b5adbd;box-shadow:-8px -6px #c0baca;animation:steam 2.6s steps(8) infinite}
+@keyframes greet{0%,65%,100%{rotate:0deg}72%,88%{rotate:12deg}80%,94%{rotate:-9deg}}
+@keyframes book{50%{rotate:6deg;scale:1.035}}
+@keyframes pulse{0%,14%,26%,100%{opacity:0}8%,21%{opacity:1}}
+@keyframes blink{0%,94%,98%,100%{opacity:0}95%{opacity:1}}
+@keyframes tilt{50%{rotate:-6deg;translate:4px -4px}}
+@keyframes steam{0%{opacity:0}30%{opacity:.85}100%{transform:translate(6px,-24px);opacity:0}}
+.still .object,.still .object *{animation:none!important;transition:none!important}
+.still .object i{display:none}
+@media(prefers-reduced-motion:reduce){.object i{display:none}.object:hover .art,.card:hover .cover{transform:none}}
+.site .grid{gap:38px 26px}
+.site .card .cover{border-radius:14px;margin-bottom:18px}
+.site .card h3{line-height:1.23;letter-spacing:-.033em}
+.site .card small{display:block;line-height:1.6;font-size:16px}
+.site .strip{padding:42px 0}
+.site .strip p{font-size:20px}
+.prose{line-height:1.8;overflow-wrap:anywhere}
+.prose.large{font-size:1.2em}
+.prose h2,.prose h3{margin:1.4em 0 .6em}
+.readtools{margin:36px 0;padding:20px 0;border-block:1px solid var(--line);font-size:16px;color:var(--b)}
+#progress{position:fixed;inset:0 0 auto;height:4px;background:var(--b);transform-origin:left;z-index:4}
+.studio .panel{box-shadow:0 6px 25px #12255106}
+.studio .state{font-weight:700;color:#143cbe}
+.editor aside h3{margin-top:0}
+.language-block{border-top:1px solid var(--line);margin-top:25px}
+.tools{gap:8px}.tools .actions{gap:6px;justify-content:start;position:static;padding:0}
+.tools button{padding:6px 10px;border-radius:7px;background:#edf2ff;color:#153bb6;font-size:14px}
+.tools button:hover{background:#dce6ff}
+.studio form>.actions{z-index:3}
+.history{margin-top:22px}
+.history summary{cursor:pointer;font-weight:650}
+.history .entry>div{max-width:100%}
+dialog{border:0;border-radius:18px;width:min(95%,850px);padding:28px;color:#151927}
+dialog::backdrop{background:#12192b88}
+dialog .reading{margin:26px auto}
+@media(max-width:760px){.site header{padding:14px 0}.site .hero{padding:26px 0 32px}.hero .actions{margin-bottom:8px}.site .card h3{font-size:22px}.site .grid{gap:30px}.site .strip{padding:26px 0}.site .strip p{font-size:18px}.site .lang a{padding:6px 8px}.object:after{display:none}.editor input{max-width:100%}}
