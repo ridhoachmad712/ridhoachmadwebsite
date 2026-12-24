@@ -33,8 +33,7 @@ $arrow='<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-7-7 7 7-7
 <!doctype html>
 <html lang="{{$lang}}"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="robots" content="noindex,nofollow"><meta name="description" content="{{$t('description')}}">
-<title>@if($section!=='home'){{$label}} · @endif{{$t('brand')}}</title>
+@include('search-meta')
 <link rel="stylesheet" href="/pieces.css"><link rel="stylesheet" href="/home.css?v={{filemtime(public_path('home.css'))}}">
 @if($section!=='home')
 <link rel="stylesheet" href="/article.css">

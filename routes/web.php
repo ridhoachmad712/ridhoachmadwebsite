@@ -10,6 +10,7 @@ Route::get('/music/{track}', [SettingsController::class, 'audio'])->where('track
 Route::get('/illustration/{id}', [SettingsController::class, 'image'])->whereNumber('id');
 use App\Http\Controllers\ArticleMediaController;
 use App\Models\User;
+use App\SearchMetadata;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Auth;
 use Illuminate\Support\Facades\Route;
@@ -48,6 +49,10 @@ Route::get('/cover/{entry}', function (Entry $entry) {
     abort_unless(($entry->visible() || auth()->check()) && preg_match('~^(covers|article-media|illustrations)/~', $entry->cover), 404);
 
     return Storage::disk('local')->response($entry->cover, null, ['X-Content-Type-Options' => 'nosniff', 'Cache-Control' => 'private, no-store']);
+});
+Route::get('/sitemap.xml', function () {
+    return response()->view('sitemap', ['urls' => SearchMetadata::sitemap()])
+        ->header('Content-Type', 'application/xml; charset=UTF-8');
 });
 Route::get('/{lang?}/{section?}/{slug?}', function (Request $r, string $lang = 'id', string $section = 'home', ?string $slug = null) {
     $pages = Entry::where('topic', 'page')->get()->keyBy('slug');
